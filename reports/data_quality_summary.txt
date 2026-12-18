@@ -1,0 +1,30 @@
+
+MUTUAL FUND DATA QUALITY SUMMARY
+================================
+
+FUND MASTER
+-----------
+Total records: 40
+Unique AMFI codes: 40
+
+NAV HISTORY
+-----------
+Total records: 46000
+Unique AMFI codes: 40
+
+AMFI CODE VALIDATION
+--------------------
+Matching codes: 40
+Missing codes: 0
+Validation percentage: 100.00%
+
+Missing AMFI Codes:
+[]
+
+DATA QUALITY CHECKS
+-------------------
+Missing values in NAV history: 0
+Duplicate NAV records: 0
+
+VALIDATION STATUS:
+PASS
